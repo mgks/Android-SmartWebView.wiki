@@ -1,6 +1,5 @@
-## This is Project Smart WebView!
 ```
-# Developer(s): Ghazi Khan
+# Developer: Ghazi Khan
 # Initial release: July, 2017
 # Written in: Java
 # Type: Hybrid App Framework
