@@ -35,7 +35,7 @@
 - Add Plugins
 
 ### See also
+- **[Smart WebView Pro](https://voinsource.github.io/SmartWebView-Pro/)**
 - **[Kotlin Smart WebView](https://github.com/mgks/Kotlin-SmartWebView)**
 - **[Android FileUpload](https://github.com/mgks/Os-FileUp)**
 - **[Chromium Alt](https://github.com/mgks/Chromium-Alt)**
-- **[OpenCamera Alt](https://github.com/mgks/OpenCamera-Alt)**
