@@ -1,1 +1,1 @@
-[Donate](https://ko-fi.com/getmgks) to help support this project.
+[Donate](https://ko-fi.com/mgksdev) to help support this project.
