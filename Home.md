@@ -32,9 +32,9 @@
 - Search Bar
 - Action Menu
 - Multi User Interface
-- Add Plugins
+- Additional Plugins
 
 ### See also
-- **[Smart WebView Pro](https://mgks.dev/projects/smart-webview#pro)**
+- **[Smart WebView Plugins](https://mgks.dev/blog/smart-webview#plugins)**
 - **[Kotlin Smart WebView](https://github.com/mgks/Kotlin-SmartWebView)**
 - **[Android FileUpload](https://github.com/mgks/Os-FileUp)**
